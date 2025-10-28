@@ -1,0 +1,6 @@
+@MDK0108.Kulikov_HostAddress = http://localhost:5171
+
+GET {{MDK0108.Kulikov_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
